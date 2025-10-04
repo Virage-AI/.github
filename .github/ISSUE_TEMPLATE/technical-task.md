@@ -1,8 +1,8 @@
 ---
-name: "Technical Task / Sub-issue"
+name: "📝 Technical Task / Sub-issue"
 about: Implementation task linked to a product feature or Epic
 title: "[Component]: [Short descriptive title]"
-labels: ["technical"]
+labels: ["technical-task"]
 assignees: []
 ---
 
@@ -37,17 +37,6 @@ List the clear, testable conditions to consider this task done.
 - Related issues:
 - Related PRs:
 - API documentation:
-
----
-
-## 📊 Estimate
-Estimate of effort or complexity (in story points).
-
-| Estimate | Size |
-|----------|------|
-| 3        | M    |
-
-> Use your team’s standard estimation scale.
 
 ---
 

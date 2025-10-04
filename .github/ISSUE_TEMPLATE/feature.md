@@ -1,5 +1,5 @@
 ---
-name: "Feature / Epic"
+name: "🛠 Feature / Epic"
 about: Track a new product feature or cross-repository initiative
 title: "Feature: [Short descriptive title]"
 labels: ["feature"]
@@ -73,5 +73,4 @@ Add any relevant technical details, design considerations, or links to specs and
 
 ## 🧾 Additional Information
 - Related PRs:
-- Slack/Notion links:
 - QA / Test checklist:

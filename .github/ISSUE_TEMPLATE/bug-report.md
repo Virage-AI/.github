@@ -13,7 +13,6 @@ Include any relevant environment details (environment, branch, build, or user co
 | Field            | Value                        |
 |------------------|------------------------------|
 | Environment      | [Production / Staging / Dev] |
-| Repository       | [e.g. backend-server]        |
 | Version / Commit | [optional]                   |
 | Date / Time      | [optional]                   |
 
