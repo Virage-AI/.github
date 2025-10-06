@@ -21,53 +21,12 @@ Describe the main goals and expected outcomes.
 
 ---
 
-## ✅ Acceptance Criteria
-List the conditions that must be met for this feature to be considered complete.
-
-- [ ] Criterion 1
-- [ ] Criterion 2
-- [ ] Criterion 3
-
----
-
-## 🔗 Related Issues
-Link all implementation issues across repositories.
-
-- [ ] virage-backend#000
-- [ ] virage-worker#000
-- [ ] virage-backoffice-front#000
-
-> Tip: Use “is blocked by / blocks” relations in GitHub to link issues properly.
-
----
-
-## 📅 Timeline / Milestones
-(Optional) Indicate the expected delivery phase or release target.
-
-| Milestone   | Target Date | Status |
-|-------------|-------------|--------|
-| Definition  | YYYY-MM-DD  | ✅      |
-| Development | YYYY-MM-DD  | ⏳      |
-| Release     | YYYY-MM-DD  | 🔜     |
-
----
-
 ## 🧠 Notes / Technical Context
 Add any relevant technical details, design considerations, or links to specs and documentation.
 
 - Architecture notes
 - API contracts
 - External references
-
----
-
-## 📊 Estimates
-| Area      | Estimate (points) | Repo      |
-|-----------|-------------------|-----------|
-| Worker    | 5                 | `worker`  |
-| Backend   | 3                 | `backend` |
-| Frontend  | —                 | —         |
-| **Total** | **8**             |           |
 
 ---
 
